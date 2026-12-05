@@ -21,8 +21,8 @@ importers:
         specifier: ^1.0.2
         version: 1.1.1
       is-kit:
-        specifier: ^1.17.0
-        version: 1.17.0
+        specifier: ^1.17.1
+        version: 1.17.1
       jsonwebtoken:
         specifier: ^9.0.2
         version: 9.0.3
@@ -3708,8 +3708,8 @@ packages:
     resolution: {integrity: sha512-K55T22lfpQ63N4KEN57jZUAaAYqYHEe8veb/TycJRk9DdSCLLcovXz/mL6mOnhQaZsQGwPhuFopdQIlqGSEjiQ==}
     engines: {node: '>=18'}
 
-  is-kit@1.17.0:
-    resolution: {integrity: sha512-JIc8S4ZeDEGdJn1dln7++B31Z1CTzPpI35PnU9fInmNzwHkLRz21Bilh3GlBk+cB87AZ6tJKPwLl3zu7J3lDow==}
+  is-kit@1.17.1:
+    resolution: {integrity: sha512-NWrN6UOmCoK0Yp4zSGh8PyvqKFpdlrJHuIorpEpSilgcTNP+ZEoB14g2WDM7X0NRuAj2/ed6rddPSj8UxAwmjA==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -9779,7 +9779,7 @@ snapshots:
       global-directory: 4.0.1
       is-path-inside: 4.0.0
 
-  is-kit@1.17.0: {}
+  is-kit@1.17.1: {}
 
   is-module@1.0.0: {}
 
